@@ -41,10 +41,10 @@ $$
 
 ## Binomial Expansion
 
-Let $$P_4(p)$$ be the claim that $$(a+b)^p = \sum_{i=0}^{p} \binom{p}{i} a^{p-i} b^i$$, where $$a, b$$ are real numbers.
+Let $$P(p)$$ be the claim that $$(a+b)^p = \sum_{i=0}^{p} \binom{p}{i} a^{p-i} b^i$$, where $$a, b$$ are real numbers.
 
-1. **Base case:** $$P_4(1)$$ is true, since $$(a+b) = a + b$$.
-2. **Assumption:** Assume $$P_4(p-1)$$ is true for $$p>1$$, i.e. $$(a+b)^{p-1} = \sum_{i=0}^{p-1} \binom{p-1}{i} a^{p-1-i} b^i$$.
+1. **Base case:** $$P(1)$$ is true, since $$(a+b) = a + b$$.
+2. **Assumption:** Assume $$P(p-1)$$ is true for $$p>1$$, i.e. $$(a+b)^{p-1} = \sum_{i=0}^{p-1} \binom{p-1}{i} a^{p-1-i} b^i$$.
 3. **Induction:**
 
 $$
