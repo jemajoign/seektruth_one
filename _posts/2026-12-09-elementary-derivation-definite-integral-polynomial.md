@@ -5,7 +5,7 @@ tags:
 - math
 ---
 
-After a series of essays here on seek(truth), I have gathered the pieces into a single, self-contained paper. It derives the definite integral of a polynomial from first principles, without derivatives and without assuming Faulhaber's formula, using only observable patterns in the binomial expansion. It is aimed at students who would like to see the formula emerge in a logical manner from basic ideas.
+After the immense excitement of discovery over the last month, I decided to formalize the proof for the 'area under a curve'. This is a proof of the results of definite integration of any polynomial, without using derivatives and without assuming Faulhaber's formula (as I had originally done). It simply uses observable patterns in numbers and works its way from there. 
 
 [**Download the PDF**](/media/pulickal-elementary-integral.pdf)
 
@@ -17,13 +17,50 @@ The paper is the end of a journey that began with an intuition for the area unde
 3. [Deriving the Sum of Squares using Binomial Expansion]({% post_url 2026-11-01-deriving-sum-of-squares %}): the first use of the nested-expansion method.
 4. [Deriving the Leading Term of the Sum of Powers]({% post_url 2026-11-06-deriving-leading-term-of-sum-of-powers %}): the last gap, which removed the need for Faulhaber's formula.
 
-# What the paper does
-Three short lemmas carry the argument: Pascal's rule, the binomial theorem, and the fact that the leading term of $1^p + 2^p + \cdots + n^p$ is $\frac{n^{p+1}}{p+1}$. From these, the limit of the Riemann sum of $c\,x^p$ over $[a,b]$ follows directly:
+One thing to note. I left out the proof for the binomial expansion and one of Pascal's identities from the paper so that it did not get too long. Those two proofs are listed below. 
+With those proofs, the paper basically builds up the idea of definite integration from basic/intuitive ideas of mathematics.
+
+## Pascal's Identity
+
+If $$\binom{p}{m} = \frac{p!}{m!(p-m)!}$$, where $$p$$ is a natural number and $$m$$ is a nonnegative integer such that $$m \le p-1$$, then
 
 $$
-\lim_{n \to \infty} \sum_{\lambda=1}^{n} f\left(\frac{\lambda(b-a)}{n}+a\right)\cdot \left(\frac{b-a}{n}\right) = \left[ \frac{c\,x^{p+1}}{p+1} \right]_a^b
+\begin{align*}
+\binom{p}{m}+\binom{p}{m+1}
+&= \frac{p!}{m!(p-m)!} + \frac{p!}{(m+1)!(p-(m+1))!} \\
+&= \frac{m+1}{m+1} \cdot \frac{p!}{m!(p-m)!} + \frac{p-m}{p-m} \cdot \frac{p!}{(m+1)!(p-m-1)!} \\
+&= \frac{(m+1)p! + (p-m)p!}{(m+1)!(p-m)!}
+= \frac{(p+1)p!}{(m+1)!(p-m)!} \\
+&= \frac{(p+1)!}{(m+1)!((p+1)-(m+1))!}
+= \binom{p+1}{m+1}
+\end{align*}
 $$
 
-and any polynomial follows by adding up its terms.
+## Binomial Expansion
 
-*Thank you, Lord, for the joy of discovery.*
+Let $$P_4(p)$$ be the claim that $$(a+b)^p = \sum_{i=0}^{p} \binom{p}{i} a^{p-i} b^i$$, where $$a, b$$ are real numbers.
+
+1. **Base case:** $$P_4(1)$$ is true, since $$(a+b) = a + b$$.
+2. **Assumption:** Assume $$P_4(p-1)$$ is true for $$p>1$$, i.e. $$(a+b)^{p-1} = \sum_{i=0}^{p-1} \binom{p-1}{i} a^{p-1-i} b^i$$.
+3. **Induction:**
+
+$$
+\begin{align*}
+(a+b)^{p} &= (a+b)\sum_{i=0}^{p-1} \binom{p-1}{i} a^{p-1-i} b^i \\
+&= \sum_{i=0}^{p-1} \binom{p-1}{i} a^{p-i} b^i + \sum_{i=0}^{p-1} \binom{p-1}{i} a^{p-1-i} b^{i+1}
+\end{align*}
+$$
+
+Re-index $$i \to i+1$$ in the first summation, separating its first term. Separate the last term of the second summation.
+
+$$
+\begin{align*}
+(a+b)^{p}
+&= a^p + \sum_{i=0}^{p-2} \binom{p-1}{i+1} a^{p-1-i} b^{i+1} + \sum_{i=0}^{p-2} \binom{p-1}{i} a^{p-1-i} b^{i+1} + b^p \\
+&= a^p + \sum_{i=0}^{p-2} \left[\binom{p-1}{i+1} + \binom{p-1}{i}\right] a^{p-1-i} b^{i+1} + b^p \\
+&= \binom{p}{0}a^p + \sum_{i=0}^{p-2} \binom{p}{i+1} a^{p-1-i} b^{i+1} + \binom{p}{p}b^p \quad \text{(Pascal's identity)} \\
+&= \binom{p}{0}a^p + \sum_{i=1}^{p-1} \binom{p}{i} a^{p-i} b^i + \binom{p}{p}b^p \quad \text{(re-index } i \to i-1\text{)} \\
+&= \sum_{i=0}^{p} \binom{p}{i} a^{p-i} b^i
+\end{align*}
+$$
+
