@@ -5,7 +5,10 @@ tags:
 - math
 ---
 
-After the immense excitement of discovery over the last month, I decided to formalize the proof for the 'area under a curve'. This is a proof of the results of definite integration of any polynomial, without using derivatives and without assuming Faulhaber's formula (as I had originally done). It simply uses observable patterns in numbers and works its way from there. 
+After the immense excitement of discovery over the last month, I decided to formalize the proof for the 'area under a curve'. 
+This is a proof for the standard formula for the definite integral of any polynomial. It  doesn't assume Faulhaber's formula (as I had originally done) 
+or assume derivates. It simply uses observable patterns in numbers and works its way from there. I thank God for all of this.
+I know it is simple, but it is also amazing. How blessed are we to experience such wonders! All glory and praise to him from whom all good things come!
 
 [**Download the PDF**](/media/pulickal-elementary-integral.pdf)
 
@@ -17,8 +20,8 @@ The paper is the end of a journey that began with an intuition for the area unde
 3. [Deriving the Sum of Squares using Binomial Expansion]({% post_url 2026-11-01-deriving-sum-of-squares %}): the first use of the nested-expansion method.
 4. [Deriving the Leading Term of the Sum of Powers]({% post_url 2026-11-06-deriving-leading-term-of-sum-of-powers %}): the last gap, which removed the need for Faulhaber's formula.
 
-One thing to note. I left out the proof for the binomial expansion and one of Pascal's identities from the paper so that it did not get too long. Those two proofs are listed below. 
-With those proofs, the paper basically builds up the idea of definite integration from basic/intuitive ideas of mathematics.
+One thing to note. I left out proofs for the binomial expansion and for one of Pascal's identities from the paper so that it did not get too long. Those two proofs are listed below. 
+Together with these proofs, the paper builds up the idea of definite integration all the way up from basic/intuitive ideas of mathematics.
 
 ## Pascal's Identity
 
