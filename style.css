@@ -44,3 +44,65 @@ img + em {
 a:not([href]) {
   color: #b5e853;
 }
+
+.share {
+  margin: 1.75em 0 1em;
+  font-size: smaller;
+  line-height: 1.7;
+}
+
+.share-fallback {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.share-label {
+  margin-right: 0.4em;
+}
+
+.share-piece {
+  white-space: nowrap;
+}
+
+.share-label,
+.share-sep,
+.share-status {
+  color: rgb(119, 157, 49);
+}
+
+.share-status:empty {
+  display: none;
+}
+
+.share-status {
+  margin-left: 0.55em;
+}
+
+.share button {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: #63c0f5;
+  text-decoration: underline;
+  text-shadow: 0 0 5px rgba(104, 182, 255, 0.5);
+  cursor: pointer;
+}
+
+.share button:hover,
+.share button:focus {
+  text-decoration: underline;
+}
+
+.share button:focus-visible,
+.share a:focus-visible {
+  outline: 1px dashed #b5e853;
+  outline-offset: 3px;
+}
+
+.share-native[hidden],
+.share-fallback[hidden] {
+  display: none !important;
+}
