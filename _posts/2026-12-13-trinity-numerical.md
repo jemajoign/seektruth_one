@@ -9,12 +9,12 @@ tags:
 
 # The Numerical Non-Mystery
 
-The Holy Trinity is a mystery, which means that it is known to us through faith and consistent with reason but not wholly comprehensible. 
-Nevertheless, the Trinity is not a numerical mystery. This was known by the Fathers. St. Augustine wrote about how, though we are one, 
-we have memory, understanding, and will. According to popular tradition, St. Patrick did the same with a three-leaf clover. One might consider
-these attempts to explain the Trinity primitive. They are not unless one makes them so. We shall find that these simple analogies are sufficient to 
-understand the Trinity numerically. Next, we will explore some of the "numerical properties" of the Trinity, which may sound odd at first, but
-perhaps not after they are explained.
+The Holy Trinity is indeed  a mystery. This means that while it is known to us through faith and consistent with reason,  
+it is ultimately beyond our capacity of comprehension.
+Nevertheless, the Trinity is not a *numerical* mystery. This was known by the Fathers, who did not hesitate to assert that God is precisely *three*. 
+According to tradition, St. Patrick explained this via a three-leaf clover. One might consider
+this attempt to explain the Trinity primitive. It is not, unless one makes it so. We shall find that this simple analogy is sufficient to 
+understand the Trinity numerically. Then, we will explore some of the numerical properties that arise from this fact.
 
 ## What It Means for God to Be One and Three
 We say that God is one or that there is one God. We may also say that God is three (i.e., God is Trinity), but not that there are three gods.
@@ -58,7 +58,7 @@ the prior leaves, and said it was like the Holy Spirit, who is distinct from the
 Whenever the objects that satisfy a proposition can be mapped one-to-one with the Trinity or the leaves of a shamrock,
 let us say that the proposition has the property ☘️. And we can then say, in shorthand notation, 
 there are ☘️ leaves and ☘️ divine Persons (or that these have a count of ☘️). 
-The fact that we can make these one-to-one mappings is what makes any *number* meaningful.[^frege-number]
+The fact that we can make these one-to-one mappings is what makes any number meaningful.[^frege-number]
 When we say that there are precisely ☘️ Persons in the Trinity, we mean that there is a one-to-one mapping between those Persons 
 and the objects that satisfy
 *any* proposition $X$ concerning which we can say 'there are ☘️ objects' that satisfy $X$. If we could not make these mappings,
@@ -78,12 +78,12 @@ Establishing how *God* and *divine Person* relate and coincide is a mystery, but
 When you think of any community, there is always a common bond and many particular bonds. 
 Community seems unimaginable to me without both, though admittedly each community exhibits
 them in varying degrees.
-If you have a friend group of ☘️ friends, how many particular relationships can there be?
 <svg width="100" height="20" xmlns="http://www.w3.org/2000/svg">
   <circle cx="10" cy="10" r="10" fill="red" />
   <circle cx="50" cy="10" r="10" fill="green" />
   <circle cx="90" cy="10" r="10" fill="blue" />
-</svg> has the following pairings or "particular relationships":
+</svg> 
+If you have a friend group of ☘️ friends, as represented above, how many particular relationships can there be?
 <svg width="240" height="20" xmlns="http://www.w3.org/2000/svg">
   <circle cx="20" cy="10" r="10" fill="red" />
   <circle cx="60" cy="10" r="10" fill="green" />
@@ -119,7 +119,7 @@ We would therefore map the red-green pair to the blue, the red-blue pair to the 
   <circle cx="194.64" cy="30" r="10" fill="red" />
 </svg>
 
-Or another way of depicting this pairing of pairings would be to have the background color of the pairings be
+Or another way of depicting this pairing would be to have the background color represent
 the non-paired object.
 
 <svg width="240" height="24" xmlns="http://www.w3.org/2000/svg">
@@ -179,6 +179,7 @@ and so on, *ad infinitum*. This is well represented as a fractal.
 })();
 </script>
 
+
 ## Trinitarian Relationships
 Knowing that there are ☘️ divine Persons and precisely ☘️ particular relationships among the divine Persons 
 must certainly catch our interest.
@@ -193,7 +194,7 @@ then the map could be interpreted in the following way.
 The phrase *held in* here is tentative and is of course not
 in any way given numerically. Let us see whether there is a more precise choice of words than *held in*. 
 
-It would seem convenient to simply remove the words *held in*. This works well
+It would seem convenient to simply remove the words *held in*. This works reasonably well
 in the case of the Spirit. The particular relationship of the Father and the Son *is* the Spirit.
 The others, however, need qualification. The particular relationship of the Father and the Spirit
 is *expressed* through the Son (as revealed in the Baptism). The particular relationship of the Son and the Spirit
@@ -203,7 +204,7 @@ is *expressed* through the Son (as revealed in the Baptism). The particular rela
 The fact that we cannot, except in broad terms, describe each pairing in the same way is significant. 
 We started by saying *held in*, but this was permissible because of its rather general meaning.
 You might even understand *held in* as a more expressive way of saying *loved by*, since *to be held*
-is *to be loved through touch*, which speaks more powerfully and viscerally to us than mere words. So, yes,
+is *to be loved through touch*, which speaks more powerfully and viscerally to us than words. So, yes,
 we can freely say that the Persons of the Trinity are all loved by each other and that 
 they love and cherish their particular relationships. Beyond this, however, we find ourselves
 requiring different words, and this is a meaningful imposition. 
@@ -211,7 +212,7 @@ requiring different words, and this is a meaningful imposition.
 *The Persons of the Trinity are not replicas of each other*. 
 To say that there are ☘️ divine Persons does not mean they are the same. On the contrary, it necessitates
 that they are distinct. As described earlier, we must be able to find some object that satisfies the proposition
-and then find another that does so as well and yet which is distinct from it. To imagine that,
+and then find another that does so while being distinct from the former. To imagine that,
 when objects are numbered, they are merely replicas of each other is a fundamental misunderstanding of *number*.
 
 In a community, each person and each particular relationship is unique. 
@@ -221,18 +222,20 @@ for the profound depths of communion, the uncompromising boundaries of individua
 No human being deserves to be "reduced to a number." By this expression, people intuit that when a person is considered
 with respect to some proposition (e.g., "\[..\] is a prisoner"), there is the danger of viewing that person
 as little more than the object of this proposition. Likewise, the aggregate of such people is treated like
-an undifferentiated mass. This has been the failure of many school systems. The State's attempts to
-systematize education often ignore the particularity of each person and of each relationship 
-(i.e., the particular relationships that should be cultivated between the teacher and each student).
-Jean Valjean is not just 24601 and the student is not just a student ID!
+an undifferentiated mass. This has been the failure of many school systems. Bureaucratic attempts to
+systematize education often ignore the uniqueness of each person and the particularity of each relationship 
+(i.e., the particular relationships that should exist between the teacher and each student).
+Jean Valjean is not just *24601* and the student is not just a student ID!
 
 # Conclusion
 It was helpful to have forgotten the number *three* for a while, to ponder its beauty with fresh eyes, perhaps
-even to see why it is most fitting for God (though this is true *a priori*). God is one in three and three in one,
+even to see some of the ways in which it is very fitting for God. God is one in three and three in one,
 the perfect community within which each Person is fully himself and fully for the other, the ideal home
-wherein the particularity of relationships can flourish without limits and yet without sacrificing unity.
+wherein the particularity of relationships can flourish without limits and without sacrificing unity.
 Isn't this what every human heart desires? It is! 
 And in Jesus, through whom we have "confidence of access" (Eph 3:14), this ideal Trinitarian community and home is *ours*.
+
+---
 
 [^frege-concept]: Gottlob Frege, *Die Grundlagen der Arithmetik* (Breslau: Wilhelm Koebner, 1884); English: *The Foundations of Arithmetic*, §46: a statement of number contains an assertion about a concept.
 [^frege-one]: Frege, *Foundations*, §55: the number 1 belongs to a concept F if something falls under F, and if whenever a and b both fall under F, a and b are the same. Frege's final definition of 1 is in §77.
