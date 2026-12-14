@@ -9,6 +9,7 @@ layout: default
 <p class="view" style="color: rgb(119 157 49)"><a href="{% if post_author %}/{{ post_author.slug }}.html{% else %}/interlocutors.html#{{ page.author }}{% endif %}">{{ page.author }}</a></p>
 
 {{content}}
+{% include share.html %}
 <hr>
 <div style="
     color: beige;

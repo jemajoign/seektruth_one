@@ -1,0 +1,104 @@
+{%- comment -%}
+  Page-level share control. Native share when the browser provides it;
+  otherwise copy-link plus plain Email, WhatsApp, Facebook, and X links.
+  No third-party scripts.
+{%- endcomment -%}
+{%- assign share_title = page.title | default: site.title | strip -%}
+{%- assign share_url = page.url | absolute_url -%}
+{%- assign share_title_q = share_title | cgi_escape | replace: '+', '%20' -%}
+{%- assign share_url_q = share_url | cgi_escape | replace: '+', '%20' -%}
+<div class="share" role="group" aria-label="Share this essay" data-share-title="{{ share_title | escape }}" data-share-url="{{ share_url | escape }}">
+  <button type="button" class="share-native" hidden>Share</button>
+  <span class="share-fallback">
+    <span class="share-label">Share:</span>
+    <span class="share-piece"><button type="button" class="share-copy">Copy link</button><span class="share-status" role="status" aria-live="polite"></span><span class="share-sep" aria-hidden="true"> - </span></span>
+    <span class="share-piece"><a href="mailto:?subject={{ share_title_q }}&amp;body={{ share_title_q }}%0A%0A{{ share_url_q }}">Email</a><span class="share-sep" aria-hidden="true"> - </span></span>
+    <span class="share-piece"><a href="https://wa.me/?text={{ share_title_q }}%20{{ share_url_q }}" target="_blank" rel="noopener noreferrer">WhatsApp</a><span class="share-sep" aria-hidden="true"> - </span></span>
+    <span class="share-piece"><a href="https://www.facebook.com/sharer/sharer.php?u={{ share_url_q }}" target="_blank" rel="noopener noreferrer">Facebook</a><span class="share-sep" aria-hidden="true"> - </span></span>
+    <span class="share-piece"><a href="https://x.com/intent/tweet?text={{ share_title_q }}&amp;url={{ share_url_q }}" target="_blank" rel="noopener noreferrer">X</a></span>
+  </span>
+</div>
+<script>
+(function (current) {
+  var root = current && current.previousElementSibling;
+  if (!root || !root.getAttribute || !root.getAttribute('data-share-url')) return;
+
+  var title = root.getAttribute('data-share-title') || document.title;
+  var url = root.getAttribute('data-share-url');
+  var payload = { title: title, url: url };
+  var nativeBtn = root.querySelector('.share-native');
+  var fallback = root.querySelector('.share-fallback');
+  var copyBtn = root.querySelector('.share-copy');
+  var status = root.querySelector('.share-status');
+
+  function canNativeShare() {
+    if (!navigator.share) return false;
+    if (!navigator.canShare) return true;
+    try {
+      return navigator.canShare(payload);
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function showFallback() {
+    nativeBtn.hidden = true;
+    fallback.hidden = false;
+  }
+
+  if (canNativeShare()) {
+    nativeBtn.hidden = false;
+    fallback.hidden = true;
+    nativeBtn.addEventListener('click', function () {
+      navigator.share(payload).catch(function (err) {
+        if (err && err.name !== 'AbortError') showFallback();
+      });
+    });
+    return;
+  }
+
+  function legacyCopy(text) {
+    return new Promise(function (resolve, reject) {
+      var field = document.createElement('textarea');
+      field.value = text;
+      field.setAttribute('readonly', '');
+      field.style.position = 'fixed';
+      field.style.top = '0';
+      field.style.left = '-9999px';
+      document.body.appendChild(field);
+      field.select();
+      var ok = false;
+      try {
+        ok = document.execCommand('copy');
+      } catch (err) {
+        ok = false;
+      }
+      document.body.removeChild(field);
+      if (ok) resolve();
+      else reject();
+    });
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).catch(function () {
+        return legacyCopy(text);
+      });
+    }
+    return legacyCopy(text);
+  }
+
+  var resetTimer;
+  copyBtn.addEventListener('click', function () {
+    copyText(url).then(function () {
+      status.textContent = 'Link copied';
+    }).catch(function () {
+      status.textContent = 'Could not copy';
+    });
+    window.clearTimeout(resetTimer);
+    resetTimer = window.setTimeout(function () {
+      status.textContent = '';
+    }, 2000);
+  });
+})(document.currentScript);
+</script>
