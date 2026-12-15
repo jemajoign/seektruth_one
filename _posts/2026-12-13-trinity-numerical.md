@@ -96,7 +96,7 @@ If you have a friend group of ☘️ friends, as represented above, how many par
 </svg>
 
 The answer is of course precisely ☘️. How splendid! Everything that has a count of ☘️ will exhibit this same property:
-*the number of pairings is equal to the number of objects*. And there is no other nonzero count that exhibits this property.
+*the number of pairings is equal to the number of objects*. And there is *no other* nonzero count that exhibits this property other than ☘️.
 We have already established that there is a one-to-one mapping between all things that have a count of ☘️.
 This means there must be a mapping between ☘️ objects and the ☘️ pairings of those objects.
 The most symmetrical choice for this mapping would be to map each pairing to the only object that is not included in the pairing.
