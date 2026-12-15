@@ -22,17 +22,16 @@
 
 <body>
   <header>
-    <div class="container" style="display: flex;">
-      <div style="width: 80%">
+    <div class="container site-header-row">
+      <div class="site-header-title">
         <a id="a-title" href="{{ '/' | relative_url }}">
           <h1>{{ site.title | default: site.github.repository_name }}</h1>
         </a>
         <h2>{{ site.description | default: site.github.project_tagline }}</h2>
       </div>
-      <div>
-        <a href="https://mailchi.mp/amorischristi.org/seektruthone">
-          <img src="/media/Subscribe.png" class="zoom-hover top-right-logo">
-        </a>
+      <div class="subscribe-header">
+        <a class="subscribe-btn" href="https://mailchi.mp/amorischristi.org/seektruthone">Get new essays by email</a>
+        <span class="subscribe-note">A monthly overview of new essays</span>
       </div>
     </div>
   </header>

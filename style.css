@@ -106,3 +106,103 @@ a:not([href]) {
 .share-fallback[hidden] {
   display: none !important;
 }
+/* Subscribe (preview, Dec 15 2026) */
+.site-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.site-header-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.subscribe-header {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  margin-top: 4px;
+}
+
+.subscribe-btn {
+  display: inline-block;
+  padding: 7px 16px;
+  border: 1px solid #b5e853;
+  border-radius: 3px;
+  background: rgba(181, 232, 83, 0.06);
+  color: #b5e853;
+  font-family: Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
+  font-size: 15px;
+  line-height: 1.4;
+  text-decoration: none;
+  text-shadow: 0 0 5px rgba(181, 232, 83, 0.15);
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.subscribe-btn:hover,
+.subscribe-btn:focus {
+  background: rgba(181, 232, 83, 0.16);
+  color: #c9f27a;
+  text-decoration: none;
+}
+
+.subscribe-btn:focus-visible {
+  outline: 1px dashed #b5e853;
+  outline-offset: 3px;
+}
+
+.subscribe-note {
+  margin-top: 6px;
+  font-size: 12px;
+  color: rgb(119, 157, 49);
+}
+
+.subscribe-box {
+  margin: 2em 0 2em;
+  padding: 18px 22px;
+  border: 1px dashed rgba(181, 232, 83, 0.55);
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.subscribe-box p {
+  margin: 0;
+}
+
+.subscribe-box-title {
+  color: #b5e853;
+  font-size: 18px;
+  margin-bottom: 4px !important;
+}
+
+.subscribe-box-text {
+  color: #d0d0d0;
+  margin-bottom: 14px !important;
+}
+
+@media (max-width: 600px) {
+  .site-header-row {
+    flex-wrap: wrap;
+  }
+
+  .subscribe-header {
+    align-items: flex-start;
+    text-align: left;
+    margin-top: 14px;
+    width: 100%;
+  }
+
+  .subscribe-note {
+    max-width: 242px;   /* same width as the header button, so the caption wraps neatly under it */
+    line-height: 1.4;
+  }
+
+  .subscribe-box {
+    padding: 16px 16px;
+  }
+}
