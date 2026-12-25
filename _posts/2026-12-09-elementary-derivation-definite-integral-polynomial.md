@@ -1,6 +1,7 @@
 ---
 title: "Elementary Derivation of the Definite Integral of a Polynomial"
 author: Rev. Thomas J. Pulickal
+version: v1.1 (2026-12-25)
 tags:
 - math
 ---
